@@ -1,0 +1,10 @@
+Laboratori tancat. Components de tercers, tots amb llicencia MIT o OFL:
+- three.js (MIT), jsPDF (MIT)
+- Doctora: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft (MIT)
+- Ma: WebXR Input Profiles, generic-hand (MIT)
+- Pictogrames GHS: @ghs-hazard-pictograms/assets (MIT)
+- Lletres: Lexend, Cinzel, Cormorant Garamond, Great Vibes, Mrs Saint Delafield (SIL OFL 1.1)
+La historia, el laboratori i el certificat son ficcio educativa.
+
+Anton (tipografia): SIL Open Font License 1.1, The Anton Project Authors.
+Mapa del món: Natural Earth (domini públic), via world-atlas.
