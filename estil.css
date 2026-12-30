@@ -99,6 +99,7 @@ form{display:grid;gap:10px}#fesc input{font-size:20px;min-height:52px;font-weigh
 @media(max-height:460px){#titol p{font-size:15px;margin-bottom:8px}#titol button{font-size:22px;min-height:46px;padding:10px 40px 12px}#mon .mf{padding:30px 16px 70px}.mt{font-size:34px}.mp{font-size:14px;margin-top:6px}.torna{bottom:10px}#inici h2{font-size:26px}#inici p{margin:6px 0 8px;font-size:15px}}
 #pas1,#pas2{display:grid;gap:8px}#inici #e-av{margin:0;font-size:16px;font-weight:700;color:#ffd0c4;min-height:0}#e-av:empty{display:none}#con{font-size:26px!important;font-weight:700;letter-spacing:.2em;text-transform:uppercase;min-height:58px!important}#enr{background:none;border:0;color:#fff;text-decoration:underline;justify-self:start;padding:0;font-size:15px}
 .env{list-style:decimal;padding-left:1.4em;display:grid;gap:6px;font-size:17px}.env b{overflow-wrap:anywhere}#c-av{font-weight:700;font-size:17px}
+.rod em{font-style:normal;font-weight:700;font-size:15px}
 @keyframes crida{70%,100%{box-shadow:0 0 0 22px #e8452c00}}
 #inici h2{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;text-shadow:0 4px 30px #000;text-wrap:balance}
 .mapa{display:block;width:100%;border-radius:8px}.tu{font-size:14px;color:var(--suau);font-weight:500}.jo{margin-left:auto;width:fit-content;max-width:90%;background:var(--verd);color:#fff;border-radius:14px 14px 3px 14px;padding:9px 14px;font-weight:500}
